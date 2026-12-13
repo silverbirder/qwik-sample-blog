@@ -12,7 +12,8 @@ export default extendConfig(baseConfig, () => {
     },
     plugins: [
       staticAdapter({
-        origin: "https://yoursite.qwik.dev",
+        origin: "https://silverbirder-qwik-sample-blog.vercel.app",
+        sitemapOutFile: null,
       }),
     ],
   };
